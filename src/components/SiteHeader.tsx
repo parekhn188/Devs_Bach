@@ -8,6 +8,7 @@ const links = [
   { href: "/activities", label: "Activities" },
   { href: "/places", label: "Places" },
   { href: "/stay", label: "Stay" },
+  { href: "/food", label: "Food" },
   { href: "/flights", label: "Flights" },
 ];
 

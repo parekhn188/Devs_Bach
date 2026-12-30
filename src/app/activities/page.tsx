@@ -10,9 +10,9 @@ export default function ActivitiesPage() {
   return (
     <main className="page paper" id="activities">
       <p className="section-kicker">Activities</p>
-      <h1>Draft loop</h1>
+      <h1>Options by island</h1>
       <p className="lede">
-        These days are a starting plan for the island loop. Open a trail to zoom the map onto the path.
+        Big Island loop first, other islands below. Nothing is locked.
       </p>
       {itinerary.days.map((day) => (
         <section className="day-block" key={day.id} id={day.id} data-day-id={day.id}>
@@ -43,8 +43,8 @@ export default function ActivitiesPage() {
         </section>
       ))}
       <div className="card-grid">
-        {activities.map((activity) => {
-          const location = locations[activity.locationId];
+        {activities.filter((activity) => (activity.island ?? "Big Island") === "Big Island").map((activity) => {
+          const location = activity.locationId ? locations[activity.locationId] : undefined;
           return (
             <article className="card activity-card" key={activity.id} data-activity-id={activity.id}>
               {activity.photo ? (
@@ -78,6 +78,28 @@ export default function ActivitiesPage() {
           );
         })}
       </div>
+      {["Maui", "Oʻahu", "Kauaʻi"].map((island) => (
+        <section key={island}>
+          <h2>{island}</h2>
+          <div className="card-grid">
+            {activities.filter((activity) => activity.island === island).map((activity) => (
+              <article className="card activity-card" key={activity.id} data-activity-id={activity.id}>
+                <p className="caption">{activity.kind}</p>
+                <h3>{activity.name}</h3>
+                <p>{activity.duration}, {activity.difficulty}</p>
+                <p>{activity.notes}</p>
+                {activity.link ? (
+                  <p className="stop-links">
+                    <a className="maps" href={activity.link} target="_blank" rel="noreferrer">
+                      {activity.linkLabel || "Official page"}
+                    </a>
+                  </p>
+                ) : null}
+              </article>
+            ))}
+          </div>
+        </section>
+      ))}
       <p className="photo-credits">
         Place photographs from Wikimedia Commons, including work by Famartin, Farragutful, and other credited photographers.
       </p>

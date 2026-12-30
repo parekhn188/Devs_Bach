@@ -1,9 +1,8 @@
-# Flight planning. Muse: fill rows as people book. Leave confirmation codes out of this file.
-# Fares checked 30 Dec 2026, CAD per person roundtrip economy, sensible 1-stop routing.
+# Fares checked 30 Dec 2026, CAD per person roundtrip economy. No confirmation codes here.
 suggestedRouting:
-  origin: YYZ
+  origin: SFO and YYZ
   arrive: KOA
-  notes: Connect through YVR or HNL, about 12 hours each way. Leading window Jun 3-15, 2027 checked at about CAD 979 per person (cheapest seen CAD 858 with a longer layover). Alternate window Jun 10-22, 2027 checked at about CAD 1,254 per person (cheapest seen CAD 1,044). The leading window saves roughly CAD 275 per person, about CAD 1,375 across five crew. No clean YYZ-ITO fare was found for either window, so fly KOA both ways. Confirm the actual schedule when the window locks.
+  notes: Five fly from SFO, three from YYZ. Everyone lands KOA.
 window:
   earliest: 2027-06-03
   latest: 2027-06-22
@@ -15,8 +14,8 @@ windows:
     fareCadPerPerson: 979
     cheapestSeenCad: 858
     link: "https://www.google.com/travel/flights?q=Flights%20from%20YYZ%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
-    linkLabel: Search YYZ to KOA, Jun 3-15 on Google Flights
-    notes: Thursday to Tuesday. Leading window on price and on beating the mid-June crowd build.
+    linkLabel: Search YYZ to KOA, Jun 3-15
+    notes: YYZ about CAD 979. SFO about CAD 956.
   - id: alternate
     start: 2027-06-10
     end: 2027-06-22
@@ -24,48 +23,87 @@ windows:
     fareCadPerPerson: 1254
     cheapestSeenCad: 1044
     link: "https://www.google.com/travel/flights?q=Flights%20from%20YYZ%20to%20KOA%20on%202027-06-10%20returning%202027-06-22"
-    linkLabel: Search YYZ to KOA, Jun 10-22 on Google Flights
-    notes: Thursday to Tuesday. Same trip shape, about CAD 275 per person more from YYZ.
+    linkLabel: Search YYZ to KOA, Jun 10-22
+    notes: YYZ about CAD 1,254. SFO about CAD 956.
 flights:
-  - id: flt-addy
-    personId: addy
-    name: Addy
+  - id: flt-dev
+    personId: dev
+    name: Dev
     status: unbooked
     airline: null
     flight: null
-    from: YYZ
+    from: SFO
     to: KOA
     depart: null
     arrive: null
-    notes: Waiting on window choice. Budget about CAD 979 for Jun 3-15 or CAD 1,254 for Jun 10-22, checked 30 Dec 2026.
-    link: "https://www.google.com/travel/flights?q=Flights%20from%20YYZ%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
-    linkLabel: Search the leading window on Google Flights
-  - id: flt-aum
-    personId: aum
-    name: Aum
-    status: unbooked
-    airline: null
-    flight: null
-    from: YYZ
-    to: KOA
-    depart: null
-    arrive: null
-    notes: Waiting on window choice. Budget about CAD 979 for Jun 3-15 or CAD 1,254 for Jun 10-22, checked 30 Dec 2026.
-    link: "https://www.google.com/travel/flights?q=Flights%20from%20YYZ%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
-    linkLabel: Search the leading window on Google Flights
+    notes: Budget about CAD 956 either window, nonstop options. Checked 30 Dec 2026.
+    link: "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
+    linkLabel: Search SFO to KOA, Jun 3-15
   - id: flt-harshil
     personId: harshil
     name: Harshil
     status: unbooked
     airline: null
     flight: null
+    from: SFO
+    to: KOA
+    depart: null
+    arrive: null
+    notes: Budget about CAD 956 either window, nonstop options. Checked 30 Dec 2026.
+    link: "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
+    linkLabel: Search SFO to KOA, Jun 3-15
+  - id: flt-aum
+    personId: aum
+    name: Aum
+    status: unbooked
+    airline: null
+    flight: null
+    from: SFO
+    to: KOA
+    depart: null
+    arrive: null
+    notes: Budget about CAD 956 either window, nonstop options. Checked 30 Dec 2026.
+    link: "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
+    linkLabel: Search SFO to KOA, Jun 3-15
+  - id: flt-vishwa
+    personId: vishwa
+    name: Vishwa
+    status: unbooked
+    airline: null
+    flight: null
+    from: SFO
+    to: KOA
+    depart: null
+    arrive: null
+    notes: Budget about CAD 956 either window, nonstop options. Checked 30 Dec 2026.
+    link: "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
+    linkLabel: Search SFO to KOA, Jun 3-15
+  - id: flt-tanmay
+    personId: tanmay
+    name: Tanmay
+    status: unbooked
+    airline: null
+    flight: null
+    from: SFO
+    to: KOA
+    depart: null
+    arrive: null
+    notes: Budget about CAD 956 either window, nonstop options. Checked 30 Dec 2026.
+    link: "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
+    linkLabel: Search SFO to KOA, Jun 3-15
+  - id: flt-nisarg
+    personId: nisarg
+    name: Nisarg
+    status: unbooked
+    airline: null
+    flight: null
     from: YYZ
     to: KOA
     depart: null
     arrive: null
-    notes: Waiting on window choice. Budget about CAD 979 for Jun 3-15 or CAD 1,254 for Jun 10-22, checked 30 Dec 2026.
+    notes: Budget about CAD 979 Jun 3-15 or CAD 1,254 Jun 10-22, 1 stop. Checked 30 Dec 2026.
     link: "https://www.google.com/travel/flights?q=Flights%20from%20YYZ%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
-    linkLabel: Search the leading window on Google Flights
+    linkLabel: Search YYZ to KOA, Jun 3-15
   - id: flt-henil
     personId: henil
     name: Henil
@@ -76,12 +114,12 @@ flights:
     to: KOA
     depart: null
     arrive: null
-    notes: Waiting on window choice. Budget about CAD 979 for Jun 3-15 or CAD 1,254 for Jun 10-22, checked 30 Dec 2026.
+    notes: Budget about CAD 979 Jun 3-15 or CAD 1,254 Jun 10-22, 1 stop. Checked 30 Dec 2026.
     link: "https://www.google.com/travel/flights?q=Flights%20from%20YYZ%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
-    linkLabel: Search the leading window on Google Flights
-  - id: flt-vishwa
-    personId: vishwa
-    name: Vishwa
+    linkLabel: Search YYZ to KOA, Jun 3-15
+  - id: flt-dhairya
+    personId: dhairya
+    name: Dhairya
     status: unbooked
     airline: null
     flight: null
@@ -89,6 +127,6 @@ flights:
     to: KOA
     depart: null
     arrive: null
-    notes: Waiting on window choice. Budget about CAD 979 for Jun 3-15 or CAD 1,254 for Jun 10-22, checked 30 Dec 2026.
+    notes: Budget about CAD 979 Jun 3-15 or CAD 1,254 Jun 10-22, 1 stop. Checked 30 Dec 2026.
     link: "https://www.google.com/travel/flights?q=Flights%20from%20YYZ%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
-    linkLabel: Search the leading window on Google Flights
+    linkLabel: Search YYZ to KOA, Jun 3-15

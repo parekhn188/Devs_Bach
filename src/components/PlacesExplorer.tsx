@@ -38,6 +38,7 @@ export function PlacesExplorer({
   const activitiesByLocation = useMemo(() => {
     const grouped: Record<string, Activity[]> = {};
     for (const activity of activities) {
+      if (!activity.locationId) continue;
       grouped[activity.locationId] ??= [];
       grouped[activity.locationId].push(activity);
     }

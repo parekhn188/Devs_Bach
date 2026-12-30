@@ -8,7 +8,6 @@ export default function FlightsPage() {
       <p className="section-kicker">Flights</p>
       <h1>Getting to {trip.airports.primary}</h1>
       <p className="lede">{flights.suggestedRouting.notes}</p>
-      <p>{trip.airports.notes}</p>
       {flights.windows ? (
         <div className="card-grid">
           {flights.windows.map((window) => (

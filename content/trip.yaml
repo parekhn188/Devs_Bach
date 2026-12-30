@@ -17,26 +17,26 @@ dates:
     start: 2027-06-03
     end: 2027-06-15
     nights: 12
-    notes: Leading window. Thursday to Tuesday. YYZ–KOA checked 30 Dec 2026 at about CAD 979 per person for a sensible 1-stop routing, cheapest seen CAD 858 with a longer layover.
+    notes: Leading. YYZ about CAD 979, SFO about CAD 956.
   alternateWindow:
     start: 2027-06-10
     end: 2027-06-22
     nights: 12
-    notes: Alternate window. Thursday to Tuesday. YYZ–KOA checked 30 Dec 2026 at about CAD 1,254 per person for a sensible 1-stop routing, cheapest seen CAD 1,044. About CAD 275 per person more than the leading window.
-  notes: June is dry on the Kona and Kohala side with calm snorkelling. No humpback whales in June; that season ends around April. King Kamehameha Day is June 11 in both windows, so expect local events and possible closures. Crowds and prices build from mid-June, which also favours the leading window.
+    notes: Alternate. YYZ about CAD 1,254, SFO about CAD 956.
+  notes: June, dry west side, calm snorkelling. King Kamehameha Day Jun 11.
 airports:
   primary: KOA
   alternate: ITO
-  notes: Most of the crew is on Toronto time. There is no nonstop from YYZ to Kona or Hilo. Typical routings connect in Vancouver or Honolulu, about 12 hours each way. No clean YYZ–ITO fare was found for either June window, so plan on KOA both ways. Anyone coming from SFO has a nonstop to KOA, checked at about CAD 956 for both windows.
+  notes: SFO has nonstops to KOA. YYZ connects via YVR or HNL, about 12h each way.
 lodging:
   status: idea
   area: Split stay — Kona/Kohala, Waimea, Volcano, then back to Kona
-  notes: Twelve nights is enough for a proper loop instead of one base. Roughly 4 nights Kona, 2 nights Waimea, 3 nights Volcano, 3 nights back in Kona. Keep cancellable rates until the window locks.
+  notes: 4 Kona, 2 Waimea, 3 Volcano, 3 Kona. Cancellable until dates lock.
 cars:
   count: 2
-  notes: Two cars for five people. Book cancellable rates once dates lock. Hawaiʻi Volcanoes is cashless.
+  notes: Two cars for eight. Cancellable rates.
 food:
-  notes: Vegetarian options are easiest around Kona and Waimea, thinner in Volcano village and Hilo. Stock the house kitchen on arrival and again before the Volcano nights.
+  notes: Vegetarian is easiest in Kona and Waimea. Stock the kitchen before Volcano nights.
 packing:
   - Reef-safe mineral sunscreen
   - Layers for Maunakea, which can sit near freezing after dark

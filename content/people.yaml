@@ -1,17 +1,26 @@
-# Crew. Display names match the existing availability calendar.
+# Crew and home airports.
 people:
-  - id: addy
-    name: Addy
-    origin: YYZ
-  - id: aum
-    name: Aum
-    origin: YYZ
+  - id: dev
+    name: Dev
+    origin: SFO
   - id: harshil
     name: Harshil
+    origin: SFO
+  - id: aum
+    name: Aum
+    origin: SFO
+  - id: vishwa
+    name: Vishwa
+    origin: SFO
+  - id: tanmay
+    name: Tanmay
+    origin: SFO
+  - id: nisarg
+    name: Nisarg
     origin: YYZ
   - id: henil
     name: Henil
     origin: YYZ
-  - id: vishwa
-    name: Vishwa
+  - id: dhairya
+    name: Dhairya
     origin: YYZ

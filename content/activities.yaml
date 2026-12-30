@@ -3,6 +3,7 @@
 activities:
   - id: act-kilauea-iki
     name: Kīlauea Iki crater hike
+    island: Big Island
     link: https://www.nps.gov/thingstodo/ttd_kilauea_iki.htm
     linkLabel: NPS trail guide
     locationId: loc-kilauea-iki
@@ -16,6 +17,7 @@ activities:
     notes: 3.3 mile loop. No extra hike permit beyond park entry.
   - id: act-crater-rim
     name: Halemaʻumaʻu overlook walk
+    island: Big Island
     link: https://www.nps.gov/places/eruption-viewing-from-uekahuna.htm
     linkLabel: NPS eruption viewing
     locationId: loc-halemaumau
@@ -29,6 +31,7 @@ activities:
     notes: Check NPS alerts the week of the trip.
   - id: act-maunakea
     name: Maunakea sunset and stars
+    island: Big Island
     link: https://hilo.hawaii.edu/maunakea/visitor-information/station
     linkLabel: Visitor Information Station
     locationId: loc-maunakea
@@ -42,6 +45,7 @@ activities:
     notes: Bring warm layers. Do not drive to the summit after dark unless the rental and conditions allow it.
   - id: act-pololu
     name: Pololū lookout and valley hike
+    island: Big Island
     link: https://www.lovebigisland.com/pololu-valley/
     linkLabel: Pololū guide
     locationId: loc-pololu
@@ -55,6 +59,7 @@ activities:
     notes: Go early for parking. Swim only if the ocean is calm.
   - id: act-waipio
     name: Waipiʻo lookout
+    island: Big Island
     link: https://www.lovebigisland.com/waipio-valley/
     linkLabel: Waipiʻo guide and road rules
     locationId: loc-waipio
@@ -68,6 +73,7 @@ activities:
     notes: Do not hike the closed road.
   - id: act-akaka
     name: ʻAkaka Falls loop
+    island: Big Island
     link: https://dlnr.hawaii.gov/dsp/parks/hawaii/akaka-falls-state-park/
     linkLabel: State park page, fees and hours
     locationId: loc-akaka
@@ -81,6 +87,7 @@ activities:
     notes: Pair with the Hāmākua drive.
   - id: act-two-step
     name: Two Step morning snorkel
+    island: Big Island
     link: https://www.nps.gov/puho/learn/historyculture/puuhonua-o-honaunau.htm
     linkLabel: Puʻuhonua o Hōnaunau (NPS)
     locationId: loc-two-step
@@ -94,6 +101,7 @@ activities:
     notes: Reef shoes help on the entry.
   - id: act-manta
     name: Kona manta night snorkel
+    island: Big Island
     link: https://seaparadise.com/experience-manta-rays-at-night-in-kona/
     linkLabel: Book with Sea Paradise
     locationId: loc-koa
@@ -107,6 +115,7 @@ activities:
     notes: Do not book this on arrival night.
   - id: act-punaluu
     name: Punaluʻu black sand stop
+    island: Big Island
     link: https://www.lovebigisland.com/punaluu-black-sand-beach/
     linkLabel: Punaluʻu guide
     locationId: loc-punaluu
@@ -120,6 +129,7 @@ activities:
     notes: Keep a respectful distance from wildlife.
   - id: act-thurston
     name: Thurston Lava Tube walk
+    island: Big Island
     link: https://www.nps.gov/places/nahuku.htm
     linkLabel: NPS Nāhuku page
     locationId: loc-thurston
@@ -131,6 +141,7 @@ activities:
     notes: Pair with Halemaʻumaʻu overlooks. Check NPS alerts for closures.
   - id: act-hapuna
     name: Hāpuna beach and Waialea snorkel
+    island: Big Island
     link: https://dlnr.hawaii.gov/dsp/parks/hawaii/hapuna-beach-state-recreation-area/
     linkLabel: State park page, fees and hours
     locationId: loc-hapuna
@@ -142,6 +153,7 @@ activities:
     notes: Recovery day between bigger drives. Go in the morning before the wind.
   - id: act-coffee
     name: Kona coffee farm tour
+    island: Big Island
     link: https://www.greenwellfarms.com/pages/big-island-kona-coffee-tours
     linkLabel: Greenwell Farms tours
     locationId: loc-coffee
@@ -151,3 +163,136 @@ activities:
     difficulty: Easy
     photoNote: Coffee rows above Kealakekua Bay.
     notes: Pair with Two Step. Book ahead for a group of five.
+
+  - id: haleakala-sunrise
+    name: Haleakalā sunrise
+    island: Maui
+    link: https://www.nps.gov/hale/planyourvisit/sunrise.htm
+    linkLabel: NPS sunrise reservations
+    kind: photo
+    status: idea
+    duration: Half day
+    difficulty: Easy, cold and high
+    photoNote: Above the clouds at 10,000 ft.
+    notes: Reserve 60 or 2 days ahead. Sunset needs no reservation.
+  - id: road-to-hana
+    name: Road to Hāna and Waiʻānapanapa
+    island: Maui
+    link: https://dlnr.hawaii.gov/dsp/parks/maui/waianapanapa-state-park/
+    linkLabel: State park page and reservations
+    kind: drive
+    status: idea
+    duration: Full day
+    difficulty: Easy, long drive
+    photoNote: Waterfalls, black sand, jungle road.
+    notes: Waiʻānapanapa entry books 30 days ahead.
+  - id: molokini-snorkel
+    name: Molokini and Turtle Town snorkel
+    island: Maui
+    link: "https://www.google.com/maps/search/?api=1&query=Molokini+snorkel+tour+Maui"
+    linkLabel: Find Molokini tours
+    kind: water
+    status: idea
+    duration: Half day
+    difficulty: Easy
+    photoNote: Crater reef, clearest water on Maui.
+    notes: Morning boats, calmer water.
+  - id: iao-valley
+    name: ʻĪao Valley
+    island: Maui
+    link: https://dlnr.hawaii.gov/dsp/parks/maui/iao-valley-state-monument/
+    linkLabel: State park page
+    kind: hike
+    status: idea
+    duration: 1-2 hours
+    difficulty: Easy
+    photoNote: Green needle, river pools.
+    notes: Non-residents reserve entry and parking.
+  - id: diamond-head
+    name: Diamond Head summit
+    island: Oʻahu
+    link: https://dlnr.hawaii.gov/dsp/parks/oahu/diamond-head-state-monument/
+    linkLabel: State park page and reservations
+    kind: hike
+    status: idea
+    duration: 1-2 hours
+    difficulty: Moderate
+    photoNote: Crater rim over Waikīkī.
+    notes: Timed entry, book up to 30 days ahead.
+  - id: hanauma-bay
+    name: Hanauma Bay snorkel
+    island: Oʻahu
+    link: https://www.honolulu.gov/parks/hanauma-bay/
+    linkLabel: City of Honolulu reservations
+    kind: water
+    status: idea
+    duration: Half day
+    difficulty: Easy
+    photoNote: Protected reef bay.
+    notes: Closed Mon-Tue. Reservations open 2 days ahead.
+  - id: pearl-harbor
+    name: Pearl Harbor and USS Arizona
+    island: Oʻahu
+    link: https://www.nps.gov/perl/index.htm
+    linkLabel: NPS Pearl Harbor
+    kind: history
+    status: idea
+    duration: Half day
+    difficulty: Easy
+    photoNote: Memorial over the Arizona.
+    notes: Arizona boat tickets release 8 weeks and 24h ahead.
+  - id: north-shore-oahu
+    name: North Shore loop
+    island: Oʻahu
+    link: "https://www.google.com/maps/search/?api=1&query=Waimea+Bay+North+Shore+Oahu"
+    linkLabel: Waimea Bay on Maps
+    kind: drive
+    status: idea
+    duration: Full day
+    difficulty: Easy
+    photoNote: Big-wave beaches, calm in June.
+    notes: Waimea Bay, Haleʻiwa, shrimp trucks, shave ice.
+  - id: waimea-canyon
+    name: Waimea Canyon and Kōkeʻe
+    island: Kauaʻi
+    link: https://dlnr.hawaii.gov/dsp/parks/kauai/waimea-canyon-state-park/
+    linkLabel: State park page
+    kind: drive
+    status: idea
+    duration: Full day
+    difficulty: Easy to moderate
+    photoNote: Red gorge, island views.
+    notes: $5 entry, $10 parking. No day reservation.
+  - id: haena-kee
+    name: Hāʻena, Kēʻē Beach and Kalalau start
+    island: Kauaʻi
+    link: https://dlnr.hawaii.gov/dsp/parks/kauai/haena-state-park/
+    linkLabel: State park page and reservations
+    kind: hike
+    status: idea
+    duration: Half to full day
+    difficulty: Moderate
+    photoNote: Nāpali cliffs from the trail.
+    notes: Entry and parking book 30 days ahead, sell out fast.
+  - id: napali-boat
+    name: Nāpali Coast by boat
+    island: Kauaʻi
+    link: "https://www.google.com/maps/search/?api=1&query=Napali+Coast+boat+tour+Kauai"
+    linkLabel: Find Nāpali boat tours
+    kind: water
+    status: idea
+    duration: Half day
+    difficulty: Easy
+    photoNote: Sea caves and cliffs from the water.
+    notes: June is the calm season for the north shore.
+  - id: wailua-kayak
+    name: Wailua River kayak
+    island: Kauaʻi
+    link: https://dlnr.hawaii.gov/dsp/parks/kauai/wailua-river-state-park/
+    linkLabel: State park page
+    kind: water
+    status: idea
+    duration: Half day
+    difficulty: Easy to moderate
+    photoNote: Jungle river to the falls.
+    notes: Check falls trail status before booking.

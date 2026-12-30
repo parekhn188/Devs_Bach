@@ -46,7 +46,8 @@ export type Location = {
 export type Activity = {
   id: string;
   name: string;
-  locationId: string;
+  locationId?: string;
+  island?: string;
   kind: string;
   status: string;
   duration: string;
@@ -175,4 +176,10 @@ export function getLoopRoute(locations = getLocations(), itinerary = getItinerar
   }
 
   return route;
+}
+
+export type FoodPlace = { name: string; island: string; area: string; notes: string; link: string };
+
+export function getFood() {
+  return readYaml<{ places: FoodPlace[] }>("food.yaml").places;
 }

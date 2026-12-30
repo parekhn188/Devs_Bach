@@ -9,7 +9,6 @@ export default function StayPage() {
       <p className="section-kicker">Accommodations</p>
       <h1>Where we sleep</h1>
       <p className="lede">{stay.summary}</p>
-      <p>{trip.lodging.notes}</p>
       <ul className="stay-needs">
         {stay.needs.map((need) => (
           <li key={need}>{need}</li>

@@ -1,0 +1,67 @@
+# Vegetarian-friendly picks. Links open Maps.
+places:
+  - name: Journey Cafe
+    island: Big Island
+    area: Kona
+    notes: Vegan cafe on Aliʻi Drive.
+    link: "https://www.google.com/maps/search/?api=1&query=Journey+Cafe+Kailua-Kona"
+  - name: Herbivores
+    island: Big Island
+    area: Kona
+    notes: Vegan, big portions.
+    link: "https://www.google.com/maps/search/?api=1&query=Herbivores+Kailua-Kona+Hawaii"
+  - name: Village Burger
+    island: Big Island
+    area: Waimea
+    notes: Veggie burgers, easy group stop.
+    link: "https://www.google.com/maps/search/?api=1&query=Village+Burger+Waimea+Hawaii"
+  - name: Cafe Ono
+    island: Big Island
+    area: Volcano
+    notes: Garden cafe, veg-friendly. Cash.
+    link: "https://www.google.com/maps/search/?api=1&query=Cafe+Ono+Volcano+Hawaii"
+  - name: Pineapples
+    island: Big Island
+    area: Hilo
+    notes: Open-air, solid veg options.
+    link: "https://www.google.com/maps/search/?api=1&query=Pineapples+Island+Fresh+Cuisine+Hilo"
+  - name: Moku Roots
+    island: Maui
+    area: Lahaina side
+    notes: Vegan, farm-driven.
+    link: "https://www.google.com/maps/search/?api=1&query=Moku+Roots+Maui"
+  - name: Choice Health Bar
+    island: Maui
+    area: Pāʻia
+    notes: Acai, smoothies, light lunch.
+    link: "https://www.google.com/maps/search/?api=1&query=Choice+Health+Bar+Paia+Maui"
+  - name: Cafe Des Amis
+    island: Maui
+    area: Kihei
+    notes: Crepes and curries, veg options.
+    link: "https://www.google.com/maps/search/?api=1&query=Cafe+Des+Amis+Paia+Maui"
+  - name: Tane Vegan Izakaya
+    island: Oʻahu
+    area: Honolulu
+    notes: Vegan sushi, book ahead.
+    link: "https://www.google.com/maps/search/?api=1&query=Tane+Vegan+Izakaya+Honolulu"
+  - name: Juicy Brew
+    island: Oʻahu
+    area: Honolulu
+    notes: Vegan cafe, Kaimukī.
+    link: "https://www.google.com/maps/search/?api=1&query=Juicy+Brew+Honolulu"
+  - name: Beet Box Cafe
+    island: Oʻahu
+    area: North Shore
+    notes: Vegan cafe in Haleʻiwa.
+    link: "https://www.google.com/maps/search/?api=1&query=Beet+Box+Cafe+Haleiwa"
+  - name: Eat Healthy Cafe
+    island: Kauaʻi
+    area: Kapaʻa
+    notes: Vegan cafe and bakery.
+    link: "https://www.google.com/maps/search/?api=1&query=Eat+Healthy+Cafe+Kapaa+Kauai"
+  - name: Hanalei Taro and Juice
+    island: Kauaʻi
+    area: Hanalei
+    notes: Taro burgers, smoothies.
+    link: "https://www.google.com/maps/search/?api=1&query=Hanalei+Taro+Juice+Co"
