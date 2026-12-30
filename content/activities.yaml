@@ -296,3 +296,243 @@ activities:
     difficulty: Easy to moderate
     photoNote: Jungle river to the falls.
     notes: Check falls trail status before booking.
+
+  - id: hilo-farmers-market
+    name: Hilo Farmers Market
+    island: Big Island
+    link: "https://www.google.com/maps/search/?api=1&query=Hilo+Farmers+Market+Hawaii"
+    linkLabel: Open in Maps
+    kind: market
+    status: idea
+    duration: 1-2 hours
+    difficulty: Easy
+    photoNote: Biggest market on the island.
+    notes: Wed and Sat are the big days. Fruit, flowers, food stalls.
+
+  - id: ola-brew
+    name: Ola Brew and Kuleana Rum
+    island: Big Island
+    link: "https://www.google.com/maps/search/?api=1&query=Ola+Brew+Kailua-Kona"
+    linkLabel: Open in Maps
+    kind: drinks
+    status: idea
+    duration: Evening
+    difficulty: Easy
+    photoNote: Local beer and rum, Kona side.
+    notes: Brewery taproom plus a rum tasting nearby. Easy group night.
+
+  - id: cacao-chocolate
+    name: Cacao farm and chocolate tasting
+    island: Big Island
+    link: "https://www.google.com/maps/search/?api=1&query=Big+Island+cacao+farm+chocolate+tour"
+    linkLabel: Open in Maps
+    kind: food
+    status: idea
+    duration: 2 hours
+    difficulty: Easy
+    photoNote: Tree to bar, Hamakua side.
+    notes: Farm tours near Hilo and Honokaa. Book ahead.
+
+  - id: paniolo-ranch
+    name: Paniolo ranch ride, Waimea
+    island: Big Island
+    link: "https://www.google.com/maps/search/?api=1&query=Waimea+Hawaii+horseback+riding+ranch"
+    linkLabel: Open in Maps
+    kind: ranch
+    status: idea
+    duration: 2-3 hours
+    difficulty: Easy to moderate
+    photoNote: Cowboy country, not beach Hawaii.
+    notes: Horseback rides through upcountry pasture.
+
+  - id: imiloa
+    name: Imiloa Astronomy Center
+    island: Big Island
+    link: "https://www.google.com/maps/search/?api=1&query=Imiloa+Astronomy+Center+Hilo"
+    linkLabel: Open in Maps
+    kind: culture
+    status: idea
+    duration: 2 hours
+    difficulty: Easy
+    photoNote: Hawaiian navigation meets astronomy.
+    notes: Planetarium in Hilo. Pairs with a Maunakea night.
+
+  - id: upcountry-maui
+    name: Upcountry Maui loop
+    island: Maui
+    link: "https://www.google.com/maps/search/?api=1&query=Alii+Kula+Lavender+Maui"
+    linkLabel: Open in Maps
+    kind: food
+    status: idea
+    duration: Half day
+    difficulty: Easy
+    photoNote: Lavender, goat cheese, vodka.
+    notes: Alii Kula Lavender, Surfing Goat Dairy, Ocean Vodka, all near Kula.
+
+  - id: hookipa
+    name: Hookipa turtles and windsurfers
+    island: Maui
+    link: "https://www.google.com/maps/search/?api=1&query=Hookipa+Beach+Park+Maui"
+    linkLabel: Open in Maps
+    kind: photo
+    status: idea
+    duration: 1 hour
+    difficulty: Easy
+    photoNote: Turtles on the sand, pros on the water.
+    notes: Late afternoon is best. No swimming, just watch.
+
+  - id: maui-ocean-center
+    name: Maui Ocean Center
+    island: Maui
+    link: "https://www.google.com/maps/search/?api=1&query=Maui+Ocean+Center"
+    linkLabel: Open in Maps
+    kind: culture
+    status: idea
+    duration: 2 hours
+    difficulty: Easy
+    photoNote: Shark tunnel, native reef exhibits.
+    notes: Good rainy or recovery day in Maalaea.
+
+  - id: paia-town
+    name: Paia town and food trucks
+    island: Maui
+    link: "https://www.google.com/maps/search/?api=1&query=Paia+Maui+town"
+    linkLabel: Open in Maps
+    kind: town
+    status: idea
+    duration: Half day
+    difficulty: Easy
+    photoNote: Surf town, galleries, shave ice.
+    notes: Last real stop before the Road to Hana.
+
+  - id: haleakala-bike
+    name: Bike down Haleakala
+    island: Maui
+    link: "https://www.google.com/maps/search/?api=1&query=Haleakala+bike+tour+Maui"
+    linkLabel: Open in Maps
+    kind: adventure
+    status: idea
+    duration: Half day
+    difficulty: Moderate
+    photoNote: Coast from summit to sea level.
+    notes: Guided downhill rides, sunrise or morning.
+
+  - id: bishop-museum
+    name: Bishop Museum
+    island: Oʻahu
+    link: "https://www.google.com/maps/search/?api=1&query=Bishop+Museum+Honolulu"
+    linkLabel: Open in Maps
+    kind: culture
+    status: idea
+    duration: 2-3 hours
+    difficulty: Easy
+    photoNote: Best Hawaiian history collection anywhere.
+    notes: Planetarium and lava demos too.
+
+  - id: iolani-palace
+    name: Iolani Palace
+    island: Oʻahu
+    link: "https://www.google.com/maps/search/?api=1&query=Iolani+Palace+Honolulu"
+    linkLabel: Open in Maps
+    kind: history
+    status: idea
+    duration: 1-2 hours
+    difficulty: Easy
+    photoNote: Only royal palace in the US.
+    notes: Book the guided tour.
+
+  - id: kakaako
+    name: Kakaako murals and breweries
+    island: Oʻahu
+    link: "https://www.google.com/maps/search/?api=1&query=Kakaako+murals+Honolulu"
+    linkLabel: Open in Maps
+    kind: town
+    status: idea
+    duration: Evening
+    difficulty: Easy
+    photoNote: Street art blocks, local beer.
+    notes: Walls change yearly. Good first night in Honolulu.
+
+  - id: kualoa-ranch
+    name: Kualoa Ranch
+    island: Oʻahu
+    link: "https://www.google.com/maps/search/?api=1&query=Kualoa+Ranch+Oahu"
+    linkLabel: Open in Maps
+    kind: adventure
+    status: idea
+    duration: Half day
+    difficulty: Easy
+    photoNote: Jurassic valley, ocean on one side.
+    notes: Movie sites, ATV, or horseback tours.
+
+  - id: byodo-in
+    name: Byodo-In Temple
+    island: Oʻahu
+    link: "https://www.google.com/maps/search/?api=1&query=Byodo-In+Temple+Hawaii"
+    linkLabel: Open in Maps
+    kind: photo
+    status: idea
+    duration: 1 hour
+    difficulty: Easy
+    photoNote: Temple under the Koolau cliffs.
+    notes: Quiet, photogenic, small entry fee.
+
+  - id: mountain-tubing
+    name: Mountain tubing, old sugar ditches
+    island: Kauaʻi
+    link: "https://www.google.com/maps/search/?api=1&query=Kauai+mountain+tubing"
+    linkLabel: Open in Maps
+    kind: adventure
+    status: idea
+    duration: Half day
+    difficulty: Easy
+    photoNote: Float tunnels through jungle.
+    notes: Lihue side. Book ahead, sells out.
+
+  - id: hanapepe-art-night
+    name: Hanapepe Friday Art Night
+    island: Kauaʻi
+    link: "https://www.google.com/maps/search/?api=1&query=Hanapepe+Art+Night+Kauai"
+    linkLabel: Open in Maps
+    kind: town
+    status: idea
+    duration: Evening
+    difficulty: Easy
+    photoNote: Galleries and food trucks in a plantation town.
+    notes: Fridays only.
+
+  - id: kilauea-lighthouse
+    name: Kilauea Point lighthouse
+    island: Kauaʻi
+    link: "https://www.google.com/maps/search/?api=1&query=Kilauea+Point+National+Wildlife+Refuge"
+    linkLabel: Open in Maps
+    kind: photo
+    status: idea
+    duration: 1 hour
+    difficulty: Easy
+    photoNote: Seabirds and cliff views.
+    notes: Reservations for 16+, Wed-Sat only.
+
+  - id: kauai-coffee
+    name: Kauai Coffee estate
+    island: Kauaʻi
+    link: "https://www.google.com/maps/search/?api=1&query=Kauai+Coffee+Company"
+    linkLabel: Open in Maps
+    kind: food
+    status: idea
+    duration: 1 hour
+    difficulty: Easy
+    photoNote: Largest coffee farm in the US.
+    notes: Free tastings, Kalaheo.
+
+  - id: poipu-turtles
+    name: Poipu Beach turtles at sunset
+    island: Kauaʻi
+    link: "https://www.google.com/maps/search/?api=1&query=Poipu+Beach+Kauai+turtles"
+    linkLabel: Open in Maps
+    kind: photo
+    status: idea
+    duration: 1 hour
+    difficulty: Easy
+    photoNote: Turtles haul out most evenings.
+    notes: Stay 10 feet back. Easy south shore stop.
