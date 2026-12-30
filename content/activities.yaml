@@ -1,0 +1,102 @@
+# Activities Muse can update. status: idea | held | booked
+# photo is a file under public/. photoAlt is the image description.
+activities:
+  - id: act-kilauea-iki
+    name: Kīlauea Iki crater hike
+    locationId: loc-kilauea-iki
+    kind: hike
+    status: idea
+    duration: 2–3 hours
+    difficulty: Moderate
+    photo: /images/kilauea-iki.jpg
+    photoAlt: Kīlauea Iki crater floor and cinder cone
+    photoNote: Morning light on the crater floor and hapuʻu ferns.
+    notes: 3.3 mile loop. No extra hike permit beyond park entry.
+  - id: act-crater-rim
+    name: Halemaʻumaʻu overlook walk
+    locationId: loc-halemaumau
+    kind: photo
+    status: idea
+    duration: 1–2 hours
+    difficulty: Easy
+    photo: /images/halemaumau.jpg
+    photoAlt: Halemaʻumaʻu crater from the overlook
+    photoNote: Steam, rim light, and a wide crater frame.
+    notes: Check NPS alerts the week of the trip.
+  - id: act-maunakea
+    name: Maunakea sunset and stars
+    locationId: loc-maunakea
+    kind: photo
+    status: idea
+    duration: Evening
+    difficulty: Easy at the visitor station
+    photo: /images/mauna-kea.jpg
+    photoAlt: Observatories on Maunakea above the clouds
+    photoNote: Summit glow, then a long exposure from the visitor station.
+    notes: Bring warm layers. Do not drive to the summit after dark unless the rental and conditions allow it.
+  - id: act-pololu
+    name: Pololū lookout and valley hike
+    locationId: loc-pololu
+    kind: hike
+    status: idea
+    duration: Half day
+    difficulty: Steep but short
+    photo: /images/pololu.jpg
+    photoAlt: Sea cliffs and islets from the Pololū lookout
+    photoNote: Sea cliffs, black sand, and late-morning side light.
+    notes: Go early for parking. Swim only if the ocean is calm.
+  - id: act-waipio
+    name: Waipiʻo lookout
+    locationId: loc-waipio
+    kind: photo
+    status: idea
+    duration: 30 minutes
+    difficulty: Easy
+    photo: /images/waipio.jpg
+    photoAlt: Waipiʻo Valley walls and black-sand beach from the lookout
+    photoNote: Valley walls and the black-sand beach from above.
+    notes: Do not hike the closed road.
+  - id: act-akaka
+    name: ʻAkaka Falls loop
+    locationId: loc-akaka
+    kind: hike
+    status: idea
+    duration: 1 hour
+    difficulty: Easy
+    photo: /images/akaka.jpg
+    photoAlt: ʻAkaka Falls dropping into the rainforest gorge
+    photoNote: Vertical falls in rainforest shade.
+    notes: Pair with the Hāmākua drive.
+  - id: act-two-step
+    name: Two Step morning snorkel
+    locationId: loc-two-step
+    kind: water
+    status: idea
+    duration: 2 hours
+    difficulty: Easy to moderate
+    photo: /images/two-step.jpg
+    photoAlt: Lava entry into Honaunau Bay at Two Step
+    photoNote: Clear water over lava shelves.
+    notes: Reef shoes help on the entry.
+  - id: act-manta
+    name: Kona manta night snorkel
+    locationId: loc-koa
+    kind: water
+    status: idea
+    duration: Evening
+    difficulty: Easy
+    photo: /images/manta.jpg
+    photoAlt: Manta ray feeding in dive lights off Kona
+    photoNote: Optional. Book 3–4 weeks ahead once dates lock.
+    notes: Do not book this on arrival night.
+  - id: act-punaluu
+    name: Punaluʻu black sand stop
+    locationId: loc-punaluu
+    kind: photo
+    status: idea
+    duration: 45 minutes
+    difficulty: Easy
+    photo: /images/punaluu.jpg
+    photoAlt: Black sand and surf at Punaluʻu
+    photoNote: Black sand, palms, and turtles if they are hauled out.
+    notes: Keep a respectful distance from wildlife.

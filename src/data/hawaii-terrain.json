@@ -1,0 +1,10 @@
+{
+  "minLng": -160.65,
+  "maxLng": -154.7,
+  "minLat": 18.85,
+  "maxLat": 22.35,
+  "width": 320,
+  "height": 200,
+  "maxMeters": 4053.0,
+  "source": "Mapzen/AWS Terrain Tiles, terrarium, zoom 9"
+}

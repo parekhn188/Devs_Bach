@@ -1,0 +1,64 @@
+# Flight planning. Muse: fill rows as people book. Leave confirmation codes out of this file.
+suggestedRouting:
+  origin: YYZ
+  arrive: KOA
+  notes: Connect through YVR or HNL. Air Canada lists YYZ–HNL and YVR–KOA seasonal service. Confirm the actual schedule when dates lock.
+window:
+  earliest: 2027-03-01
+  latest: 2027-06-30
+flights:
+  - id: flt-addy
+    personId: addy
+    name: Addy
+    status: unbooked
+    airline: null
+    flight: null
+    from: YYZ
+    to: KOA
+    depart: null
+    arrive: null
+    notes: Waiting on dates.
+  - id: flt-aum
+    personId: aum
+    name: Aum
+    status: unbooked
+    airline: null
+    flight: null
+    from: YYZ
+    to: KOA
+    depart: null
+    arrive: null
+    notes: Waiting on dates.
+  - id: flt-harshil
+    personId: harshil
+    name: Harshil
+    status: unbooked
+    airline: null
+    flight: null
+    from: YYZ
+    to: KOA
+    depart: null
+    arrive: null
+    notes: Waiting on dates.
+  - id: flt-henil
+    personId: henil
+    name: Henil
+    status: unbooked
+    airline: null
+    flight: null
+    from: YYZ
+    to: KOA
+    depart: null
+    arrive: null
+    notes: Waiting on dates.
+  - id: flt-vishwa
+    personId: vishwa
+    name: Vishwa
+    status: unbooked
+    airline: null
+    flight: null
+    from: YYZ
+    to: KOA
+    depart: null
+    arrive: null
+    notes: Waiting on dates.

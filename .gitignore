@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local availability store
+data/availability.json
+tmp-verify
+src/api-parked
+public/data/availability-seed.json

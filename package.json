@@ -1,27 +1,33 @@
 {
-  "name": "devs-bach-site",
+  "name": "devs-bach",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
+    "build:pages": "node scripts/build-pages.mjs",
     "start": "next start",
     "lint": "eslint"
   },
   "dependencies": {
+    "motion": "^15.0.4",
+    "next": "15.5.9",
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "next": "15.5.9"
+    "three": "^0.188.0",
+    "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@tailwindcss/postcss": "^4",
-    "tailwindcss": "^4",
+    "@types/three": "^0.188.0",
     "eslint": "^9",
     "eslint-config-next": "15.5.9",
-    "@eslint/eslintrc": "^3"
+    "playwright": "^1.66.1",
+    "tailwindcss": "^4",
+    "typescript": "^5"
   }
 }

@@ -1,0 +1,17 @@
+# Crew. Display names match the existing availability calendar.
+people:
+  - id: addy
+    name: Addy
+    origin: YYZ
+  - id: aum
+    name: Aum
+    origin: YYZ
+  - id: harshil
+    name: Harshil
+    origin: YYZ
+  - id: henil
+    name: Henil
+    origin: YYZ
+  - id: vishwa
+    name: Vishwa
+    origin: YYZ

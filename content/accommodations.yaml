@@ -1,0 +1,44 @@
+# Lodging ideas Muse can update. status: idea | held | booked
+# Do not put confirmation numbers, door codes, Wi-Fi passwords, or phone numbers here.
+
+status: open
+summary: The group still needs a house. Keep a west-side base for sunset and manta access, and add a volcano night only if the drive days need it.
+needs:
+  - Sleeps five, with room for camera gear
+  - Parking for two cars
+  - Kitchen, laundry, and a place to dry rain shells
+  - Cancellable rates until dates lock
+  - Quiet enough for early trail mornings
+options:
+  - id: stay-kona
+    name: Kona coast house
+    area: Kona
+    kind: house
+    status: idea
+    sleeps: 5
+    nights: 4
+    notes: Closest to KOA, Two Step, and a manta night. Best default if the loop starts and ends on the west side.
+  - id: stay-waimea
+    name: Waimea cottage
+    area: Waimea
+    kind: house
+    status: idea
+    sleeps: 5
+    nights: 4
+    notes: Cooler evenings and a shorter drive to Maunakea and Kohala. Longer haul to the Kona snorkel stops.
+  - id: stay-volcano
+    name: Volcano village night
+    area: Volcano
+    kind: cabin
+    status: idea
+    sleeps: 5
+    nights: 1
+    notes: Optional split stay after the crater day. Only worth it if the west-side house makes the volcano drive too long.
+  - id: stay-hilo
+    name: Hilo side rental
+    area: Hilo
+    kind: house
+    status: idea
+    sleeps: 5
+    nights: 4
+    notes: Useful only if flights land at ITO or the group wants rain, falls, and the Hāmākua coast as the base.

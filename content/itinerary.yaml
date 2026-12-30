@@ -1,0 +1,67 @@
+# Draft loop. Muse: rewrite days after dates lock. activityId and locationId must match the other content files.
+status: draft
+days:
+  - id: day-1
+    title: Arrive and west-side light
+    summary: Land at KOA, pick up cars, groceries, and a first sunset on the Kona coast.
+    stops:
+      - time: Afternoon
+        title: Arrive KOA
+        locationId: loc-koa
+        notes: Cluster arrivals if possible so one car can wait.
+      - time: Sunset
+        title: Coast walk
+        locationId: loc-koa
+        notes: Keep the first night easy.
+  - id: day-2
+    title: Volcano day
+    summary: Drive to Hawaiʻi Volcanoes for the crater hike and rim overlooks.
+    stops:
+      - time: Morning
+        title: Kīlauea Iki
+        activityId: act-kilauea-iki
+        locationId: loc-kilauea-iki
+      - time: Afternoon
+        title: Halemaʻumaʻu overlooks
+        activityId: act-crater-rim
+        locationId: loc-halemaumau
+  - id: day-3
+    title: Maunakea
+    summary: Slow morning, then the visitor station for sunset and stars.
+    stops:
+      - time: Evening
+        title: Maunakea visitor station
+        activityId: act-maunakea
+        locationId: loc-maunakea
+  - id: day-4
+    title: North and Hāmākua
+    summary: Pololū, Waipiʻo lookout, and ʻAkaka Falls.
+    stops:
+      - time: Morning
+        title: Pololū Valley
+        activityId: act-pololu
+        locationId: loc-pololu
+      - time: Midday
+        title: Waipiʻo lookout
+        activityId: act-waipio
+        locationId: loc-waipio
+      - time: Afternoon
+        title: ʻAkaka Falls
+        activityId: act-akaka
+        locationId: loc-akaka
+  - id: day-5
+    title: Water and south coast
+    summary: Morning snorkel, Punaluʻu on the return, optional manta night.
+    stops:
+      - time: Morning
+        title: Two Step
+        activityId: act-two-step
+        locationId: loc-two-step
+      - time: Afternoon
+        title: Punaluʻu
+        activityId: act-punaluu
+        locationId: loc-punaluu
+      - time: Night
+        title: Manta snorkel, if booked
+        activityId: act-manta
+        locationId: loc-koa

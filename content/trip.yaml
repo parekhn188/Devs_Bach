@@ -1,0 +1,34 @@
+# Trip facts. Muse: edit this file for destination, dates, and house notes.
+# Do not put confirmation numbers, door codes, or phone numbers here.
+
+title: Dev's Bach
+groomNote: Photography, trails, and a few slow evenings.
+island: Hawaiʻi Island
+islandShort: Big Island
+timezone: America/Toronto
+availabilityWindow:
+  start: 2027-03-01
+  end: 2027-06-30
+dates:
+  status: open
+  confirmedStart: null
+  confirmedEnd: null
+  notes: Dates stay open until the March–June 2027 calendar settles. Aim for late April or May, and avoid Easter week (March 28) and Memorial Day weekend (May 31).
+airports:
+  primary: KOA
+  alternate: ITO
+  notes: Most of the crew is on Toronto time. There is no nonstop from YYZ to Kona or Hilo. Typical routings connect in Vancouver or Honolulu.
+lodging:
+  status: idea
+  area: Kona or Waimea, with one night nearer Volcano if the itinerary needs it
+  notes: Keep the house on the west side for sunset and manta access, then drive the island in a loop.
+cars:
+  count: 2
+  notes: Two cars for five people. Book cancellable rates once dates lock. Hawaiʻi Volcanoes is cashless.
+packing:
+  - Reef-safe mineral sunscreen
+  - Layers for Maunakea, which can sit near freezing after dark
+  - Rain shell for Hilo and Pololū
+  - Headlamp
+  - Closed-toe shoes for lava rock
+  - No drones in state or national parks
