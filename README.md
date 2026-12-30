@@ -24,7 +24,14 @@ Muse should edit the YAML files in `content/`:
 
 The 3D island map reads `locations.yaml`. Activities read photos from `activities.yaml`. The accommodations page reads `accommodations.yaml`. See `AGENTS.md`.
 
-GitHub Pages rebuilds from `content/` when `main` is pushed. Muse should edit those YAML files in the repo, or edit them locally and push.
+The published site is a static export on Cloudflare Pages. Muse should edit those YAML files in the repo, or edit them locally. After a content change, rebuild with `npm run build` and deploy `./out`. A local edit or a GitHub push does not change the live site by itself.
+
+## Publish
+
+```bash
+npm run build
+npx wrangler pages deploy ./out --project-name devs-bach
+```
 
 ## Calendar
 

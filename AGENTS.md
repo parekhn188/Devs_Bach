@@ -18,9 +18,9 @@ Keep ids stable. `activityId` and `locationId` in the itinerary must match the o
 
 The 3D terrain map reads `content/locations.yaml`. Every place with `lat` and `lng` gets a pin and a map label. Add a location with coordinates and the pin appears on the next page load. Terrain height comes from `public/data/hawaii-height.png`. Trail paths for Kīlauea Iki, Halemaʻumaʻu, Pololū, and ʻAkaka Falls come from OpenStreetMap and live in `src/data/hawaii-trails.json`. Opening one of those places zooms the map and draws the trail. Island chapters live in `src/data/hawaii-chapters.ts` and fly the camera the way the NYC AI Atlas flies between neighborhoods.
 
-## GitHub Pages
+## Cloudflare Pages
 
-The published site is a static export. Muse should edit `content/` in the GitHub repo `parekhn188/Devs_Bach`, or edit the local folder and push to `main`. A push rebuilds Pages. Editing only the local folder does not change the published site.
+The published site is a root static export on Cloudflare Pages. Muse should edit `content/` in the GitHub repo `parekhn188/Devs_Bach`, or edit the local folder. Rebuild with `npm run build` and deploy `./out`. A GitHub push or a local-only edit does not change the live site.
 
 ## Do not
 

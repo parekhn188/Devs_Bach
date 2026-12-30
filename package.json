@@ -4,8 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "next build --turbopack",
-    "build:pages": "node scripts/build-pages.mjs",
+    "build": "node scripts/build-static.mjs",
     "start": "next start",
     "lint": "eslint"
   },
