@@ -27,6 +27,13 @@ export default function StayPage() {
               Sleeps {option.sleeps}, {option.nights} {option.nights === 1 ? "night" : "nights"}
             </p>
             <p>{option.notes}</p>
+            {option.link ? (
+              <p className="stop-links">
+                <a className="maps" href={option.link} target="_blank" rel="noreferrer">
+                  {option.linkLabel || "Search stays"}
+                </a>
+              </p>
+            ) : null}
           </article>
         ))}
       </div>

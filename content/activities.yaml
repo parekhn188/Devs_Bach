@@ -3,6 +3,8 @@
 activities:
   - id: act-kilauea-iki
     name: Kīlauea Iki crater hike
+    link: https://www.nps.gov/thingstodo/ttd_kilauea_iki.htm
+    linkLabel: NPS trail guide
     locationId: loc-kilauea-iki
     kind: hike
     status: idea
@@ -14,6 +16,8 @@ activities:
     notes: 3.3 mile loop. No extra hike permit beyond park entry.
   - id: act-crater-rim
     name: Halemaʻumaʻu overlook walk
+    link: https://www.nps.gov/places/eruption-viewing-from-uekahuna.htm
+    linkLabel: NPS eruption viewing
     locationId: loc-halemaumau
     kind: photo
     status: idea
@@ -25,6 +29,8 @@ activities:
     notes: Check NPS alerts the week of the trip.
   - id: act-maunakea
     name: Maunakea sunset and stars
+    link: https://hilo.hawaii.edu/maunakea/visitor-information/station
+    linkLabel: Visitor Information Station
     locationId: loc-maunakea
     kind: photo
     status: idea
@@ -36,6 +42,8 @@ activities:
     notes: Bring warm layers. Do not drive to the summit after dark unless the rental and conditions allow it.
   - id: act-pololu
     name: Pololū lookout and valley hike
+    link: https://www.lovebigisland.com/pololu-valley/
+    linkLabel: Pololū guide
     locationId: loc-pololu
     kind: hike
     status: idea
@@ -47,6 +55,8 @@ activities:
     notes: Go early for parking. Swim only if the ocean is calm.
   - id: act-waipio
     name: Waipiʻo lookout
+    link: https://www.lovebigisland.com/waipio-valley/
+    linkLabel: Waipiʻo guide and road rules
     locationId: loc-waipio
     kind: photo
     status: idea
@@ -58,6 +68,8 @@ activities:
     notes: Do not hike the closed road.
   - id: act-akaka
     name: ʻAkaka Falls loop
+    link: https://dlnr.hawaii.gov/dsp/parks/hawaii/akaka-falls-state-park/
+    linkLabel: State park page, fees and hours
     locationId: loc-akaka
     kind: hike
     status: idea
@@ -69,6 +81,8 @@ activities:
     notes: Pair with the Hāmākua drive.
   - id: act-two-step
     name: Two Step morning snorkel
+    link: https://www.nps.gov/puho/learn/historyculture/puuhonua-o-honaunau.htm
+    linkLabel: Puʻuhonua o Hōnaunau (NPS)
     locationId: loc-two-step
     kind: water
     status: idea
@@ -80,6 +94,8 @@ activities:
     notes: Reef shoes help on the entry.
   - id: act-manta
     name: Kona manta night snorkel
+    link: https://seaparadise.com/experience-manta-rays-at-night-in-kona/
+    linkLabel: Book with Sea Paradise
     locationId: loc-koa
     kind: water
     status: idea
@@ -91,6 +107,8 @@ activities:
     notes: Do not book this on arrival night.
   - id: act-punaluu
     name: Punaluʻu black sand stop
+    link: https://www.lovebigisland.com/punaluu-black-sand-beach/
+    linkLabel: Punaluʻu guide
     locationId: loc-punaluu
     kind: photo
     status: idea
@@ -102,6 +120,8 @@ activities:
     notes: Keep a respectful distance from wildlife.
   - id: act-thurston
     name: Thurston Lava Tube walk
+    link: https://www.nps.gov/places/nahuku.htm
+    linkLabel: NPS Nāhuku page
     locationId: loc-thurston
     kind: hike
     status: idea
@@ -111,6 +131,8 @@ activities:
     notes: Pair with Halemaʻumaʻu overlooks. Check NPS alerts for closures.
   - id: act-hapuna
     name: Hāpuna beach and Waialea snorkel
+    link: https://dlnr.hawaii.gov/dsp/parks/hawaii/hapuna-beach-state-recreation-area/
+    linkLabel: State park page, fees and hours
     locationId: loc-hapuna
     kind: water
     status: idea
@@ -120,6 +142,8 @@ activities:
     notes: Recovery day between bigger drives. Go in the morning before the wind.
   - id: act-coffee
     name: Kona coffee farm tour
+    link: https://www.greenwellfarms.com/pages/big-island-kona-coffee-tours
+    linkLabel: Greenwell Farms tours
     locationId: loc-coffee
     kind: food
     status: idea

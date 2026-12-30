@@ -14,6 +14,8 @@ windows:
     nights: 12
     fareCadPerPerson: 979
     cheapestSeenCad: 858
+    link: "https://www.google.com/travel/flights?q=Flights%20from%20YYZ%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
+    linkLabel: Search YYZ to KOA, Jun 3-15 on Google Flights
     notes: Thursday to Tuesday. Leading window on price and on beating the mid-June crowd build.
   - id: alternate
     start: 2027-06-10
@@ -21,6 +23,8 @@ windows:
     nights: 12
     fareCadPerPerson: 1254
     cheapestSeenCad: 1044
+    link: "https://www.google.com/travel/flights?q=Flights%20from%20YYZ%20to%20KOA%20on%202027-06-10%20returning%202027-06-22"
+    linkLabel: Search YYZ to KOA, Jun 10-22 on Google Flights
     notes: Thursday to Tuesday. Same trip shape, about CAD 275 per person more from YYZ.
 flights:
   - id: flt-addy
@@ -34,6 +38,8 @@ flights:
     depart: null
     arrive: null
     notes: Waiting on window choice. Budget about CAD 979 for Jun 3-15 or CAD 1,254 for Jun 10-22, checked 30 Dec 2026.
+    link: "https://www.google.com/travel/flights?q=Flights%20from%20YYZ%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
+    linkLabel: Search the leading window on Google Flights
   - id: flt-aum
     personId: aum
     name: Aum
@@ -45,6 +51,8 @@ flights:
     depart: null
     arrive: null
     notes: Waiting on window choice. Budget about CAD 979 for Jun 3-15 or CAD 1,254 for Jun 10-22, checked 30 Dec 2026.
+    link: "https://www.google.com/travel/flights?q=Flights%20from%20YYZ%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
+    linkLabel: Search the leading window on Google Flights
   - id: flt-harshil
     personId: harshil
     name: Harshil
@@ -56,6 +64,8 @@ flights:
     depart: null
     arrive: null
     notes: Waiting on window choice. Budget about CAD 979 for Jun 3-15 or CAD 1,254 for Jun 10-22, checked 30 Dec 2026.
+    link: "https://www.google.com/travel/flights?q=Flights%20from%20YYZ%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
+    linkLabel: Search the leading window on Google Flights
   - id: flt-henil
     personId: henil
     name: Henil
@@ -67,6 +77,8 @@ flights:
     depart: null
     arrive: null
     notes: Waiting on window choice. Budget about CAD 979 for Jun 3-15 or CAD 1,254 for Jun 10-22, checked 30 Dec 2026.
+    link: "https://www.google.com/travel/flights?q=Flights%20from%20YYZ%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
+    linkLabel: Search the leading window on Google Flights
   - id: flt-vishwa
     personId: vishwa
     name: Vishwa
@@ -78,3 +90,5 @@ flights:
     depart: null
     arrive: null
     notes: Waiting on window choice. Budget about CAD 979 for Jun 3-15 or CAD 1,254 for Jun 10-22, checked 30 Dec 2026.
+    link: "https://www.google.com/travel/flights?q=Flights%20from%20YYZ%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
+    linkLabel: Search the leading window on Google Flights

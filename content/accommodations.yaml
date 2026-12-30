@@ -13,6 +13,8 @@ needs:
 options:
   - id: stay-kona
     name: Kona coast house, first base
+    link: \"https://www.airbnb.ca/s/Kailua-Kona--Hawaii--United-States/homes?checkin=2027-06-03&checkout=2027-06-07&adults=6"
+    linkLabel: Search Airbnb, leading window dates, 6 guests
     area: Kona
     kind: house
     status: idea
@@ -21,6 +23,8 @@ options:
     notes: Closest to KOA, Two Step, the coffee farms, and a manta night. Arrival base while jet lag wears off.
   - id: stay-waimea
     name: Waimea cottage
+    link: \"https://www.airbnb.ca/s/Waimea--Hawaii--United-States/homes?checkin=2027-06-07&checkout=2027-06-09&adults=6"
+    linkLabel: Search Airbnb, leading window dates, 6 guests
     area: Waimea
     kind: house
     status: idea
@@ -29,6 +33,8 @@ options:
     notes: Cooler evenings and a shorter drive to Pololū, Maunakea, and the Hāmākua coast. Good food in town.
   - id: stay-volcano
     name: Volcano village house
+    link: \"https://www.airbnb.ca/s/Volcano--Hawaii--United-States/homes?checkin=2027-06-09&checkout=2027-06-12&adults=6"
+    linkLabel: Search Airbnb, leading window dates, 6 guests
     area: Volcano
     kind: cabin
     status: idea
@@ -37,6 +43,8 @@ options:
     notes: Two full volcano days without the long drive back to Kona each night. Bring groceries in; options in the village are limited.
   - id: stay-kona-return
     name: Kona coast house, final base
+    link: \"https://www.airbnb.ca/s/Kailua-Kona--Hawaii--United-States/homes?checkin=2027-06-12&checkout=2027-06-15&adults=6"
+    linkLabel: Search Airbnb, leading window dates, 6 guests
     area: Kona
     kind: house
     status: idea
@@ -45,6 +53,8 @@ options:
     notes: Back on the west side for beach days, a Maunakea weather backup, and an easy run to KOA on departure day. Same house as the first base if the owner allows a split booking.
   - id: stay-hilo
     name: Hilo side rental
+    link: \"https://www.airbnb.ca/s/Hilo--Hawaii--United-States/homes?checkin=2027-06-09&checkout=2027-06-11&adults=6"
+    linkLabel: Search Airbnb, leading window dates, 6 guests
     area: Hilo
     kind: house
     status: idea

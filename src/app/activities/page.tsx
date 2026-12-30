@@ -62,11 +62,18 @@ export default function ActivitiesPage() {
               <p>{activity.photoNote}</p>
               <p>{activity.duration}, {activity.difficulty}</p>
               <p>{activity.notes}</p>
-              {location ? (
-                <Link className="maps" href={`/places?place=${location.id}`}>
-                  {location.kind === "trail" || location.kind === "overlook" ? "See the trail" : "Show on the map"}
-                </Link>
-              ) : null}
+              <p className="stop-links">
+                {activity.link ? (
+                  <a className="maps" href={activity.link} target="_blank" rel="noreferrer">
+                    {activity.linkLabel || "Official page"}
+                  </a>
+                ) : null}
+                {location ? (
+                  <Link className="maps" href={`/places?place=${location.id}`}>
+                    {location.kind === "trail" || location.kind === "overlook" ? "See the trail" : "Show on the map"}
+                  </Link>
+                ) : null}
+              </p>
             </article>
           );
         })}

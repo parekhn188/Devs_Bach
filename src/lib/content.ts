@@ -55,6 +55,8 @@ export type Activity = {
   notes: string;
   photo?: string;
   photoAlt?: string;
+  link?: string;
+  linkLabel?: string;
 };
 
 export type Flight = {
@@ -69,11 +71,14 @@ export type Flight = {
   depart: string | null;
   arrive: string | null;
   notes: string;
+  link?: string;
+  linkLabel?: string;
 };
 
 export type FlightsFile = {
   suggestedRouting: { origin: string; arrive: string; notes: string };
   window: { earliest: string; latest: string };
+  windows?: { id: string; start: string; end: string; nights: number; fareCadPerPerson?: number; cheapestSeenCad?: number; notes: string; link?: string; linkLabel?: string }[];
   flights: Flight[];
 };
 
@@ -86,6 +91,8 @@ export type StayOption = {
   sleeps: number;
   nights: number;
   notes: string;
+  link?: string;
+  linkLabel?: string;
 };
 
 export type Accommodations = {
