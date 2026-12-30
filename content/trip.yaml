@@ -17,12 +17,12 @@ dates:
     start: 2027-06-03
     end: 2027-06-15
     nights: 12
-    notes: Leading. YYZ about CAD 979, SFO about CAD 956.
+    notes: Leading. YYZ about CAD 979, SFO about USD 660.
   alternateWindow:
     start: 2027-06-10
     end: 2027-06-22
     nights: 12
-    notes: Alternate. YYZ about CAD 1,254, SFO about CAD 956.
+    notes: Alternate. YYZ about CAD 1,254, SFO about USD 660.
   notes: June, dry west side, calm snorkelling. King Kamehameha Day Jun 11.
 airports:
   primary: KOA

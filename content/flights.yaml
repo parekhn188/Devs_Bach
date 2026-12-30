@@ -15,7 +15,7 @@ windows:
     cheapestSeenCad: 858
     link: "https://www.google.com/travel/flights?q=Flights%20from%20YYZ%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
     linkLabel: Search YYZ to KOA, Jun 3-15
-    notes: YYZ about CAD 979. SFO about CAD 956.
+    notes: YYZ about CAD 979. SFO about USD 660.
   - id: alternate
     start: 2027-06-10
     end: 2027-06-22
@@ -24,7 +24,7 @@ windows:
     cheapestSeenCad: 1044
     link: "https://www.google.com/travel/flights?q=Flights%20from%20YYZ%20to%20KOA%20on%202027-06-10%20returning%202027-06-22"
     linkLabel: Search YYZ to KOA, Jun 10-22
-    notes: YYZ about CAD 1,254. SFO about CAD 956.
+    notes: YYZ about CAD 1,254. SFO about USD 660.
 flights:
   - id: flt-dev
     personId: dev
@@ -36,7 +36,7 @@ flights:
     to: KOA
     depart: null
     arrive: null
-    notes: Budget about CAD 956 either window, nonstop options. Checked 30 Dec 2026.
+    notes: Budget about USD 660 either window, nonstop options. Checked 30 Dec 2026.
     link: "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
     linkLabel: Search SFO to KOA, Jun 3-15
   - id: flt-harshil
@@ -49,7 +49,7 @@ flights:
     to: KOA
     depart: null
     arrive: null
-    notes: Budget about CAD 956 either window, nonstop options. Checked 30 Dec 2026.
+    notes: Budget about USD 660 either window, nonstop options. Checked 30 Dec 2026.
     link: "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
     linkLabel: Search SFO to KOA, Jun 3-15
   - id: flt-aum
@@ -62,7 +62,7 @@ flights:
     to: KOA
     depart: null
     arrive: null
-    notes: Budget about CAD 956 either window, nonstop options. Checked 30 Dec 2026.
+    notes: Budget about USD 660 either window, nonstop options. Checked 30 Dec 2026.
     link: "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
     linkLabel: Search SFO to KOA, Jun 3-15
   - id: flt-vishwa
@@ -75,7 +75,7 @@ flights:
     to: KOA
     depart: null
     arrive: null
-    notes: Budget about CAD 956 either window, nonstop options. Checked 30 Dec 2026.
+    notes: Budget about USD 660 either window, nonstop options. Checked 30 Dec 2026.
     link: "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
     linkLabel: Search SFO to KOA, Jun 3-15
   - id: flt-tanmay
@@ -88,7 +88,7 @@ flights:
     to: KOA
     depart: null
     arrive: null
-    notes: Budget about CAD 956 either window, nonstop options. Checked 30 Dec 2026.
+    notes: Budget about USD 660 either window, nonstop options. Checked 30 Dec 2026.
     link: "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20KOA%20on%202027-06-03%20returning%202027-06-15"
     linkLabel: Search SFO to KOA, Jun 3-15
   - id: flt-nisarg
