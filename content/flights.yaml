@@ -1,11 +1,27 @@
 # Flight planning. Muse: fill rows as people book. Leave confirmation codes out of this file.
+# Fares checked 30 Dec 2026, CAD per person roundtrip economy, sensible 1-stop routing.
 suggestedRouting:
   origin: YYZ
   arrive: KOA
-  notes: Connect through YVR or HNL. Air Canada lists YYZ–HNL and YVR–KOA seasonal service. Confirm the actual schedule when dates lock.
+  notes: Connect through YVR or HNL, about 12 hours each way. Leading window Jun 3-15, 2027 checked at about CAD 979 per person (cheapest seen CAD 858 with a longer layover). Alternate window Jun 10-22, 2027 checked at about CAD 1,254 per person (cheapest seen CAD 1,044). The leading window saves roughly CAD 275 per person, about CAD 1,375 across five crew. No clean YYZ-ITO fare was found for either window, so fly KOA both ways. Confirm the actual schedule when the window locks.
 window:
-  earliest: 2027-03-01
-  latest: 2027-06-30
+  earliest: 2027-06-03
+  latest: 2027-06-22
+windows:
+  - id: leading
+    start: 2027-06-03
+    end: 2027-06-15
+    nights: 12
+    fareCadPerPerson: 979
+    cheapestSeenCad: 858
+    notes: Thursday to Tuesday. Leading window on price and on beating the mid-June crowd build.
+  - id: alternate
+    start: 2027-06-10
+    end: 2027-06-22
+    nights: 12
+    fareCadPerPerson: 1254
+    cheapestSeenCad: 1044
+    notes: Thursday to Tuesday. Same trip shape, about CAD 275 per person more from YYZ.
 flights:
   - id: flt-addy
     personId: addy
@@ -17,7 +33,7 @@ flights:
     to: KOA
     depart: null
     arrive: null
-    notes: Waiting on dates.
+    notes: Waiting on window choice. Budget about CAD 979 for Jun 3-15 or CAD 1,254 for Jun 10-22, checked 30 Dec 2026.
   - id: flt-aum
     personId: aum
     name: Aum
@@ -28,7 +44,7 @@ flights:
     to: KOA
     depart: null
     arrive: null
-    notes: Waiting on dates.
+    notes: Waiting on window choice. Budget about CAD 979 for Jun 3-15 or CAD 1,254 for Jun 10-22, checked 30 Dec 2026.
   - id: flt-harshil
     personId: harshil
     name: Harshil
@@ -39,7 +55,7 @@ flights:
     to: KOA
     depart: null
     arrive: null
-    notes: Waiting on dates.
+    notes: Waiting on window choice. Budget about CAD 979 for Jun 3-15 or CAD 1,254 for Jun 10-22, checked 30 Dec 2026.
   - id: flt-henil
     personId: henil
     name: Henil
@@ -50,7 +66,7 @@ flights:
     to: KOA
     depart: null
     arrive: null
-    notes: Waiting on dates.
+    notes: Waiting on window choice. Budget about CAD 979 for Jun 3-15 or CAD 1,254 for Jun 10-22, checked 30 Dec 2026.
   - id: flt-vishwa
     personId: vishwa
     name: Vishwa
@@ -61,4 +77,4 @@ flights:
     to: KOA
     depart: null
     arrive: null
-    notes: Waiting on dates.
+    notes: Waiting on window choice. Budget about CAD 979 for Jun 3-15 or CAD 1,254 for Jun 10-22, checked 30 Dec 2026.

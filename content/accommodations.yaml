@@ -2,43 +2,52 @@
 # Do not put confirmation numbers, door codes, Wi-Fi passwords, or phone numbers here.
 
 status: open
-summary: The group still needs a house. Keep a west-side base for sunset and manta access, and add a volcano night only if the drive days need it.
+summary: Twelve nights in either June window is enough for a split stay — Kona first, Waimea, Volcano, then back to Kona for the last nights and the flight out. Keep every booking cancellable until the window locks.
 needs:
   - Sleeps five, with room for camera gear
   - Parking for two cars
   - Kitchen, laundry, and a place to dry rain shells
-  - Cancellable rates until dates lock
+  - Cancellable rates until the window locks
   - Quiet enough for early trail mornings
+  - Kitchen stocked before the Volcano nights, where vegetarian options are thinner
 options:
   - id: stay-kona
-    name: Kona coast house
+    name: Kona coast house, first base
     area: Kona
     kind: house
     status: idea
     sleeps: 5
     nights: 4
-    notes: Closest to KOA, Two Step, and a manta night. Best default if the loop starts and ends on the west side.
+    notes: Closest to KOA, Two Step, the coffee farms, and a manta night. Arrival base while jet lag wears off.
   - id: stay-waimea
     name: Waimea cottage
     area: Waimea
     kind: house
     status: idea
     sleeps: 5
-    nights: 4
-    notes: Cooler evenings and a shorter drive to Maunakea and Kohala. Longer haul to the Kona snorkel stops.
+    nights: 2
+    notes: Cooler evenings and a shorter drive to Pololū, Maunakea, and the Hāmākua coast. Good food in town.
   - id: stay-volcano
-    name: Volcano village night
+    name: Volcano village house
     area: Volcano
     kind: cabin
     status: idea
     sleeps: 5
-    nights: 1
-    notes: Optional split stay after the crater day. Only worth it if the west-side house makes the volcano drive too long.
+    nights: 3
+    notes: Two full volcano days without the long drive back to Kona each night. Bring groceries in; options in the village are limited.
+  - id: stay-kona-return
+    name: Kona coast house, final base
+    area: Kona
+    kind: house
+    status: idea
+    sleeps: 5
+    nights: 3
+    notes: Back on the west side for beach days, a Maunakea weather backup, and an easy run to KOA on departure day. Same house as the first base if the owner allows a split booking.
   - id: stay-hilo
     name: Hilo side rental
     area: Hilo
     kind: house
     status: idea
     sleeps: 5
-    nights: 4
-    notes: Useful only if flights land at ITO or the group wants rain, falls, and the Hāmākua coast as the base.
+    nights: 2
+    notes: Only if the group prefers Hilo over Volcano village for the east-side nights. Wetter, more food options, longer drive to the park.

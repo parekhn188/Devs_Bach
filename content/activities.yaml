@@ -100,3 +100,30 @@ activities:
     photoAlt: Black sand and surf at Punaluʻu
     photoNote: Black sand, palms, and turtles if they are hauled out.
     notes: Keep a respectful distance from wildlife.
+  - id: act-thurston
+    name: Thurston Lava Tube walk
+    locationId: loc-thurston
+    kind: hike
+    status: idea
+    duration: 1 hour
+    difficulty: Easy
+    photoNote: Ferns at the tube entrance, then darkness inside.
+    notes: Pair with Halemaʻumaʻu overlooks. Check NPS alerts for closures.
+  - id: act-hapuna
+    name: Hāpuna beach and Waialea snorkel
+    locationId: loc-hapuna
+    kind: water
+    status: idea
+    duration: Half to full day
+    difficulty: Easy
+    photoNote: White sand and clear water on the Kohala Coast.
+    notes: Recovery day between bigger drives. Go in the morning before the wind.
+  - id: act-coffee
+    name: Kona coffee farm tour
+    locationId: loc-coffee
+    kind: food
+    status: idea
+    duration: 1–2 hours
+    difficulty: Easy
+    photoNote: Coffee rows above Kealakekua Bay.
+    notes: Pair with Two Step. Book ahead for a group of five.

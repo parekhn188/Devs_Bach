@@ -1,4 +1,5 @@
-# Draft loop. Muse: rewrite days after dates lock. activityId and locationId must match the other content files.
+# Draft loop for a 12-night June trip. Leading window Jun 3-15, 2027; alternate Jun 10-22.
+# Day shape is the same either way. activityId and locationId must match the other content files.
 status: draft
 days:
   - id: day-1
@@ -8,60 +9,152 @@ days:
       - time: Afternoon
         title: Arrive KOA
         locationId: loc-koa
-        notes: Cluster arrivals if possible so one car can wait.
+        notes: Cluster arrivals if possible so one car can wait. Stock the kitchen, including vegetarian staples for the week.
       - time: Sunset
         title: Coast walk
         locationId: loc-koa
-        notes: Keep the first night easy.
+        notes: Keep the first night easy. Toronto bodies will want sleep early.
   - id: day-2
-    title: Volcano day
-    summary: Drive to Hawaiʻi Volcanoes for the crater hike and rim overlooks.
+    title: Snorkel and coffee
+    summary: Two Step in the morning while the water is calm, coffee farm after.
     stops:
       - time: Morning
-        title: Kīlauea Iki
-        activityId: act-kilauea-iki
-        locationId: loc-kilauea-iki
-      - time: Afternoon
-        title: Halemaʻumaʻu overlooks
-        activityId: act-crater-rim
-        locationId: loc-halemaumau
+        title: Two Step snorkel
+        activityId: act-two-step
+        locationId: loc-two-step
+      - time: Midday
+        title: Kona coffee farm
+        activityId: act-coffee
+        locationId: loc-coffee
   - id: day-3
-    title: Maunakea
-    summary: Slow morning, then the visitor station for sunset and stars.
+    title: Kohala beach day
+    summary: Slow recovery day on the white-sand coast.
     stops:
-      - time: Evening
-        title: Maunakea visitor station
-        activityId: act-maunakea
-        locationId: loc-maunakea
+      - time: Morning
+        title: Hāpuna and Waialea
+        activityId: act-hapuna
+        locationId: loc-hapuna
+        notes: Morning for calm water. No alarms after this.
   - id: day-4
-    title: North and Hāmākua
-    summary: Pololū, Waipiʻo lookout, and ʻAkaka Falls.
+    title: Slow Kona, manta night
+    summary: Lazy day around the house and town, manta snorkel after dark.
+    stops:
+      - time: Daytime
+        title: Kona town and house time
+        locationId: loc-koa
+        notes: Keep it loose. Early dinner before the boat.
+      - time: Night
+        title: Manta snorkel, if booked
+        activityId: act-manta
+        locationId: loc-koa
+        notes: Book 3-4 weeks ahead once the window locks. Not on arrival night, not before a big drive.
+  - id: day-5
+    title: Pololū and move to Waimea
+    summary: North Kohala cliffs in the morning, settle into Waimea.
     stops:
       - time: Morning
         title: Pololū Valley
         activityId: act-pololu
         locationId: loc-pololu
-      - time: Midday
+      - time: Afternoon
+        title: Waimea town
+        locationId: loc-waimea
+        notes: Groceries and dinner in town. Cooler evening, good sleep.
+  - id: day-6
+    title: Waimea and Maunakea
+    summary: Slow upcountry morning, visitor station for sunset and stars.
+    stops:
+      - time: Daytime
+        title: Waimea slow morning
+        locationId: loc-waimea
+      - time: Evening
+        title: Maunakea visitor station
+        activityId: act-maunakea
+        locationId: loc-maunakea
+        notes: Layers on. Day 11 is the weather backup if clouds roll in.
+  - id: day-7
+    title: Hāmākua drive to Volcano
+    summary: Waipiʻo lookout and ʻAkaka Falls on the way east, sleep in Volcano village.
+    stops:
+      - time: Morning
         title: Waipiʻo lookout
         activityId: act-waipio
         locationId: loc-waipio
-      - time: Afternoon
+      - time: Midday
         title: ʻAkaka Falls
         activityId: act-akaka
         locationId: loc-akaka
-  - id: day-5
-    title: Water and south coast
-    summary: Morning snorkel, Punaluʻu on the return, optional manta night.
+      - time: Evening
+        title: Settle in Volcano village
+        locationId: loc-kilauea-iki
+        notes: Cook at the house. Early night before the crater hike.
+  - id: day-8
+    title: Crater hike day
+    summary: Kīlauea Iki in morning light, rim overlooks after.
     stops:
       - time: Morning
-        title: Two Step
-        activityId: act-two-step
-        locationId: loc-two-step
+        title: Kīlauea Iki
+        activityId: act-kilauea-iki
+        locationId: loc-kilauea-iki
+        notes: Arrive before 9 a.m. for parking. Park entry is cashless.
       - time: Afternoon
+        title: Halemaʻumaʻu overlooks
+        activityId: act-crater-rim
+        locationId: loc-halemaumau
+  - id: day-9
+    title: Lava tube and rim, second volcano day
+    summary: Thurston Lava Tube and the overlooks at a slower pace, second look at the crater in different light.
+    stops:
+      - time: Morning
+        title: Thurston Lava Tube
+        activityId: act-thurston
+        locationId: loc-thurston
+      - time: Afternoon
+        title: Halemaʻumaʻu overlooks, round two
+        activityId: act-crater-rim
+        locationId: loc-halemaumau
+        notes: Check NPS alerts. Do not plan around an eruption; treat any glow as a bonus.
+  - id: day-10
+    title: South coast back to Kona
+    summary: Punaluʻu black sand on the return drive, back to the west side.
+    stops:
+      - time: Morning
         title: Punaluʻu
         activityId: act-punaluu
         locationId: loc-punaluu
-      - time: Night
-        title: Manta snorkel, if booked
-        activityId: act-manta
+      - time: Afternoon
+        title: Back in Kona
         locationId: loc-koa
+        notes: Restock groceries. Sunset on the coast.
+  - id: day-11
+    title: Buffer day
+    summary: Repeat a favourite snorkel, second beach day, or Maunakea backup if day 6 clouded out.
+    stops:
+      - time: Morning
+        title: Two Step or Hāpuna, again
+        activityId: act-two-step
+        locationId: loc-two-step
+      - time: Evening
+        title: Maunakea backup, if needed
+        activityId: act-maunakea
+        locationId: loc-maunakea
+  - id: day-12
+    title: Last full day
+    summary: Slow morning, final swim, group dinner at sunset.
+    stops:
+      - time: Morning
+        title: Hāpuna final swim
+        activityId: act-hapuna
+        locationId: loc-hapuna
+      - time: Sunset
+        title: Group dinner
+        locationId: loc-koa
+        notes: Book the nice dinner for this night, not the night before an early drive.
+  - id: day-13
+    title: Depart
+    summary: Pack, return cars, fly out of KOA. Red-eye east, home the next day.
+    stops:
+      - time: Daytime
+        title: Depart KOA
+        locationId: loc-koa
+        notes: YYZ routings land the following afternoon. Do not schedule anything the morning after landing.

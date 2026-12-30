@@ -91,3 +91,39 @@ locations:
     mapsQuery: Two Step Honaunau Bay
     notes: Morning snorkel. Watch entry on lava rock.
     details: Clear water over lava shelves. Reef shoes help. Go in the morning before the wind comes up.
+  - id: loc-thurston
+    name: Thurston Lava Tube / Nāhuku
+    area: Hawaiʻi Volcanoes National Park
+    kind: trail
+    lat: 19.4139
+    lng: -155.2383
+    mapsQuery: Thurston Lava Tube Hawaii Volcanoes
+    notes: Short rainforest walk through a lava tube. Bring a headlamp for the unlit section if open.
+    details: Pair with the Halemaʻumaʻu overlooks on the second volcano day so the crater hike gets its own morning.
+  - id: loc-hapuna
+    name: Hāpuna Beach / Waialea Bay
+    area: Kohala Coast
+    kind: beach
+    lat: 19.9920
+    lng: -155.8230
+    mapsQuery: Hapuna Beach State Recreation Area
+    notes: Wide white-sand beach, calmest in the morning. June is good swimming season on this coast.
+    details: The recovery beach day. Waialea Bay next door is smaller and better for snorkelling when the water is calm.
+  - id: loc-coffee
+    name: Kona coffee farm, Captain Cook
+    area: Captain Cook
+    kind: food
+    lat: 19.4970
+    lng: -155.9140
+    mapsQuery: Kona coffee farm Captain Cook Hawaii
+    notes: Farm tour and tasting on the slope above Kealakekua Bay. Pair with the Two Step snorkel morning.
+    details: A slow, shaded stop after snorkelling. Buy beans for the house.
+  - id: loc-waimea
+    name: Waimea / Kamuela
+    area: Waimea
+    kind: town
+    lat: 20.0230
+    lng: -155.6640
+    mapsQuery: Waimea Hawaii Kamuela
+    notes: Cooler upcountry town, good food, short drive to Pololū and the Maunakea turnoff.
+    details: Base for two nights between the Kona coast and the Hāmākua drive. Vegetarian options are decent here.
