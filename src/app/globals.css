@@ -1147,3 +1147,12 @@ body:has(.cal-shell) .nav a { color: #d8d0c4; }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
+
+.island-jump { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 8px; }
+.island-jump a { border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; text-decoration: none; }
+.island-section { margin-top: 44px; padding-top: 24px; border-top: 2px solid var(--line); scroll-margin-top: 90px; }
+.island-head h2 { font-family: var(--font-bodoni), serif; font-weight: 500; font-size: 2rem; margin: 0 0 4px; }
+.island-head p { color: var(--muted); margin: 0; }
+.island-section .card-grid { margin-top: 18px; }
+.loop-details { margin-top: 48px; padding-top: 24px; border-top: 2px solid var(--line); }
+.loop-details summary { font-family: var(--font-bodoni), serif; font-size: 1.5rem; cursor: pointer; }

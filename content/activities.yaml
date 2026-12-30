@@ -137,6 +137,7 @@ activities:
     status: idea
     duration: 1 hour
     difficulty: Easy
+    photo: /images/activities/act-thurston.jpg
     photoNote: Ferns at the tube entrance, then darkness inside.
     notes: Pair with Halemaʻumaʻu overlooks. Check NPS alerts for closures.
   - id: act-hapuna
@@ -149,6 +150,7 @@ activities:
     status: idea
     duration: Half to full day
     difficulty: Easy
+    photo: /images/activities/act-hapuna.jpg
     photoNote: White sand and clear water on the Kohala Coast.
     notes: Recovery day between bigger drives. Go in the morning before the wind.
   - id: act-coffee
@@ -161,6 +163,7 @@ activities:
     status: idea
     duration: 1–2 hours
     difficulty: Easy
+    photo: /images/activities/act-coffee.jpg
     photoNote: Coffee rows above Kealakekua Bay.
     notes: Pair with Two Step. Book ahead for a group of five.
 
@@ -173,6 +176,7 @@ activities:
     status: idea
     duration: Half day
     difficulty: Easy, cold and high
+    photo: /images/activities/haleakala-sunrise.jpg
     photoNote: Above the clouds at 10,000 ft.
     notes: Reserve 60 or 2 days ahead. Sunset needs no reservation.
   - id: road-to-hana
@@ -184,6 +188,7 @@ activities:
     status: idea
     duration: Full day
     difficulty: Easy, long drive
+    photo: /images/activities/road-to-hana.jpg
     photoNote: Waterfalls, black sand, jungle road.
     notes: Waiʻānapanapa entry books 30 days ahead.
   - id: molokini-snorkel
@@ -195,6 +200,7 @@ activities:
     status: idea
     duration: Half day
     difficulty: Easy
+    photo: /images/activities/molokini-snorkel.jpg
     photoNote: Crater reef, clearest water on Maui.
     notes: Morning boats, calmer water.
   - id: iao-valley
@@ -206,6 +212,7 @@ activities:
     status: idea
     duration: 1-2 hours
     difficulty: Easy
+    photo: /images/activities/iao-valley.jpg
     photoNote: Green needle, river pools.
     notes: Non-residents reserve entry and parking.
   - id: diamond-head
@@ -217,6 +224,7 @@ activities:
     status: idea
     duration: 1-2 hours
     difficulty: Moderate
+    photo: /images/activities/diamond-head.jpg
     photoNote: Crater rim over Waikīkī.
     notes: Timed entry, book up to 30 days ahead.
   - id: hanauma-bay
@@ -228,6 +236,7 @@ activities:
     status: idea
     duration: Half day
     difficulty: Easy
+    photo: /images/activities/hanauma-bay.jpg
     photoNote: Protected reef bay.
     notes: Closed Mon-Tue. Reservations open 2 days ahead.
   - id: pearl-harbor
@@ -239,6 +248,7 @@ activities:
     status: idea
     duration: Half day
     difficulty: Easy
+    photo: /images/activities/pearl-harbor.jpg
     photoNote: Memorial over the Arizona.
     notes: Arizona boat tickets release 8 weeks and 24h ahead.
   - id: north-shore-oahu
@@ -250,6 +260,7 @@ activities:
     status: idea
     duration: Full day
     difficulty: Easy
+    photo: /images/activities/north-shore-oahu.jpg
     photoNote: Big-wave beaches, calm in June.
     notes: Waimea Bay, Haleʻiwa, shrimp trucks, shave ice.
   - id: waimea-canyon
@@ -261,6 +272,7 @@ activities:
     status: idea
     duration: Full day
     difficulty: Easy to moderate
+    photo: /images/activities/waimea-canyon.jpg
     photoNote: Red gorge, island views.
     notes: $5 entry, $10 parking. No day reservation.
   - id: haena-kee
@@ -272,6 +284,7 @@ activities:
     status: idea
     duration: Half to full day
     difficulty: Moderate
+    photo: /images/activities/haena-kee.jpg
     photoNote: Nāpali cliffs from the trail.
     notes: Entry and parking book 30 days ahead, sell out fast.
   - id: napali-boat
@@ -283,6 +296,7 @@ activities:
     status: idea
     duration: Half day
     difficulty: Easy
+    photo: /images/activities/napali-boat.jpg
     photoNote: Sea caves and cliffs from the water.
     notes: June is the calm season for the north shore.
   - id: wailua-kayak
@@ -294,6 +308,7 @@ activities:
     status: idea
     duration: Half day
     difficulty: Easy to moderate
+    photo: /images/activities/wailua-kayak.jpg
     photoNote: Jungle river to the falls.
     notes: Check falls trail status before booking.
 
@@ -306,6 +321,7 @@ activities:
     status: idea
     duration: 1-2 hours
     difficulty: Easy
+    photo: /images/activities/hilo-farmers-market.jpg
     photoNote: Biggest market on the island.
     notes: Wed and Sat are the big days. Fruit, flowers, food stalls.
 
@@ -318,6 +334,7 @@ activities:
     status: idea
     duration: Evening
     difficulty: Easy
+    photo: /images/activities/ola-brew.jpg
     photoNote: Local beer and rum, Kona side.
     notes: Brewery taproom plus a rum tasting nearby. Easy group night.
 
@@ -330,6 +347,7 @@ activities:
     status: idea
     duration: 2 hours
     difficulty: Easy
+    photo: /images/activities/cacao-chocolate.jpg
     photoNote: Tree to bar, Hamakua side.
     notes: Farm tours near Hilo and Honokaa. Book ahead.
 
@@ -342,6 +360,7 @@ activities:
     status: idea
     duration: 2-3 hours
     difficulty: Easy to moderate
+    photo: /images/activities/paniolo-ranch.jpg
     photoNote: Cowboy country, not beach Hawaii.
     notes: Horseback rides through upcountry pasture.
 
@@ -354,6 +373,7 @@ activities:
     status: idea
     duration: 2 hours
     difficulty: Easy
+    photo: /images/activities/imiloa.jpg
     photoNote: Hawaiian navigation meets astronomy.
     notes: Planetarium in Hilo. Pairs with a Maunakea night.
 
@@ -378,6 +398,7 @@ activities:
     status: idea
     duration: 1 hour
     difficulty: Easy
+    photo: /images/activities/hookipa.jpg
     photoNote: Turtles on the sand, pros on the water.
     notes: Late afternoon is best. No swimming, just watch.
 
@@ -390,6 +411,7 @@ activities:
     status: idea
     duration: 2 hours
     difficulty: Easy
+    photo: /images/activities/maui-ocean-center.jpg
     photoNote: Shark tunnel, native reef exhibits.
     notes: Good rainy or recovery day in Maalaea.
 
@@ -402,6 +424,7 @@ activities:
     status: idea
     duration: Half day
     difficulty: Easy
+    photo: /images/activities/paia-town.jpg
     photoNote: Surf town, galleries, shave ice.
     notes: Last real stop before the Road to Hana.
 
@@ -414,6 +437,7 @@ activities:
     status: idea
     duration: Half day
     difficulty: Moderate
+    photo: /images/activities/haleakala-bike.jpg
     photoNote: Coast from summit to sea level.
     notes: Guided downhill rides, sunrise or morning.
 
@@ -426,6 +450,7 @@ activities:
     status: idea
     duration: 2-3 hours
     difficulty: Easy
+    photo: /images/activities/bishop-museum.jpg
     photoNote: Best Hawaiian history collection anywhere.
     notes: Planetarium and lava demos too.
 
@@ -438,6 +463,7 @@ activities:
     status: idea
     duration: 1-2 hours
     difficulty: Easy
+    photo: /images/activities/iolani-palace.jpg
     photoNote: Only royal palace in the US.
     notes: Book the guided tour.
 
@@ -450,6 +476,7 @@ activities:
     status: idea
     duration: Evening
     difficulty: Easy
+    photo: /images/activities/kakaako.jpg
     photoNote: Street art blocks, local beer.
     notes: Walls change yearly. Good first night in Honolulu.
 
@@ -462,6 +489,7 @@ activities:
     status: idea
     duration: Half day
     difficulty: Easy
+    photo: /images/activities/kualoa-ranch.jpg
     photoNote: Jurassic valley, ocean on one side.
     notes: Movie sites, ATV, or horseback tours.
 
@@ -486,6 +514,7 @@ activities:
     status: idea
     duration: Half day
     difficulty: Easy
+    photo: /images/activities/mountain-tubing.jpg
     photoNote: Float tunnels through jungle.
     notes: Lihue side. Book ahead, sells out.
 
@@ -498,6 +527,7 @@ activities:
     status: idea
     duration: Evening
     difficulty: Easy
+    photo: /images/activities/hanapepe-art-night.jpg
     photoNote: Galleries and food trucks in a plantation town.
     notes: Fridays only.
 
@@ -510,6 +540,7 @@ activities:
     status: idea
     duration: 1 hour
     difficulty: Easy
+    photo: /images/activities/kilauea-lighthouse.jpg
     photoNote: Seabirds and cliff views.
     notes: Reservations for 16+, Wed-Sat only.
 
@@ -534,5 +565,6 @@ activities:
     status: idea
     duration: 1 hour
     difficulty: Easy
+    photo: /images/activities/poipu-turtles.jpg
     photoNote: Turtles haul out most evenings.
     notes: Stay 10 feet back. Easy south shore stop.
